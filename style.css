@@ -1,0 +1,218 @@
+body {
+    background-color: #eef6f5;
+    color: #263238;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+header {
+    background: linear-gradient(135deg, #126b68, #083f43);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 36px;
+    margin: 0 0 20px 0;
+}
+
+nav a {
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    color: white;
+    display: inline-block;
+    margin: 5px 8px;
+    padding: 10px 18px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #ffd166;
+    color: #263238;
+}
+
+main {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+    margin: 35px auto;
+    padding: 35px;
+    width: 80%;
+}
+
+h2 {
+    border-bottom: 3px solid #ffd166;
+    color: #126b68;
+    display: inline-block;
+    margin-top: 30px;
+    padding-bottom: 5px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+ul {
+    background-color: #e8f2f0;
+    border-left: 5px solid #126b68;
+    border-radius: 8px;
+    line-height: 2;
+    padding: 18px 40px;
+}
+
+/* Numbered work process */
+.process-list {
+    counter-reset: process;
+    list-style: none;
+    margin: 25px 0;
+    padding: 0;
+}
+
+.process-list li {
+    background-color: #f2f8f7;
+    border-left: 5px solid #126b68;
+    border-radius: 8px;
+    counter-increment: process;
+    margin: 15px 0;
+    padding: 15px 20px 15px 70px;
+    position: relative;
+}
+
+.process-list li::before {
+    align-items: center;
+    background-color: #126b68;
+    border-radius: 50%;
+    color: white;
+    content: counter(process);
+    display: flex;
+    font-weight: bold;
+    height: 38px;
+    justify-content: center;
+    left: 15px;
+    position: absolute;
+    top: 15px;
+    width: 38px;
+}
+
+.process-list strong {
+    color: #126b68;
+    display: block;
+    font-size: 19px;
+}
+
+.process-list span {
+    color: #526466;
+    display: block;
+    margin-top: 4px;
+}
+
+table {
+    border-collapse: collapse;
+    margin-top: 20px;
+    width: 100%;
+}
+
+caption {
+    color: #126b68;
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+th {
+    background-color: #126b68;
+    color: white;
+}
+
+th,
+td {
+    border: 1px solid #c5d8d5;
+    padding: 14px;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background-color: #f0f8f6;
+}
+
+tr:hover {
+    background-color: #fff4cf;
+}
+
+form {
+    background-color: #e8f2f0;
+    border-radius: 10px;
+    margin-top: 25px;
+    padding: 25px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    border: 1px solid #a8c4bf;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    padding: 9px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select {
+    width: 90%;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    background-color: #126b68;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    padding: 12px 20px;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #083f43;
+}
+
+footer {
+    background-color: #263238;
+    color: white;
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+@media screen and (max-width: 700px) {
+    main {
+        padding: 20px;
+        width: 85%;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    th,
+    td {
+        padding: 8px;
+    }
+}
