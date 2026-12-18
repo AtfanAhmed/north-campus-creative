@@ -183,12 +183,11 @@
             padding: 0;
         }
 
-        .contact-form-card label {
-            color: #263238;
-            display: block;
-            margin: 14px 0 7px;
+        .contact-form-card input[type="radio"] + label,
+        .contact-form-card input[type="checkbox"] + label {
+        display: inline;
+        margin: 0 16px 0 6px;
         }
-
         .contact-form-card input[type="text"],
         .contact-form-card input[type="email"],
         .contact-form-card input[type="tel"],
@@ -351,7 +350,13 @@
     <footer>
         <p>&copy; 2026 North Campus Creative. Independent student project.</p>
     </footer>
-
+<script>
+    document.querySelector("form").addEventListener("submit", function (event) {
+        event.preventDefault();
+        alert("Thanks! This is a demo form for a class project, so your message was not sent.");
+        event.target.reset();
+    });
+</script>
 </body>
 
 </html>
